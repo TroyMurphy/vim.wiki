@@ -3,7 +3,7 @@ Current vim package. To setup delete ~/.vimrc and clone this directory into home
 vimrc being updated as I work through vimcasts.
 
 This includes pathogen and 
-ycm (tlib_vim vim-addon-mw-utils)
+ycm (tlib_vim vim-addon-mw-utils) - as of date uses vim 8+ and cooperates
 ctrlp
 emmet
 powerline
